@@ -1,0 +1,24 @@
+
+DOCUMENT ID: SRC-001
+TITLE: Institutional Mental Wellness Support Guidance
+JURISDICTION: Sample educational institution
+VERSION: 1.0
+STATUS: Illustrative training document
+
+SECTION 1: Student Support
+
+Students experiencing emotional distress should be treated respectfully.
+Staff should listen without judgement and connect students with qualified
+mental health professionals when appropriate.
+
+SECTION 2: Immediate Safety
+
+When there is an immediate safety concern, staff should follow the
+institution's approved emergency response procedure and contact qualified
+emergency services when necessary.
+
+SECTION 3: Confidentiality
+
+Student information should be handled securely. Information should only
+be shared with authorized people for legitimate support and safety purposes,
+in accordance with applicable law and institutional policy.

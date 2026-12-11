@@ -1,0 +1,18 @@
+{
+    "chapter_id": "CH-05",
+    "title": "Initial Response and Immediate Safety",
+    "status": "needs_review",
+    "content": "Draft for Initial Response and Immediate Safety.\n\nSource-supported material:\nDOCUMENT ID: SRC-001 TITLE: Institutional Mental Wellness Support Guidance JURISDICTION: Sample educational institution VERSION: 1.0 STATUS: Illustrative training document SECTION 1: Student Support Students experiencing emotional distress should be treated respectfully. Staff should listen without judgement and connect students with qualified mental health professionals when appropriate. SECTION 2: Immediate Safety When there is an immediate safety concern, staff should follow the institution's",
+    "evidence": [
+        {
+            "source_id": "sample_sop_source",
+            "source_title": "sample_sop_source.txt",
+            "page_or_section": "Chunk 0",
+            "supporting_text": "DOCUMENT ID: SRC-001 TITLE: Institutional Mental Wellness Support Guidance JURISDICTION: Sample educational institution VERSION: 1.0 STATUS: Illustrative training document SECTION 1: Student Support Students experiencing emotional distress should be treated respectfully. Staff should listen without judgement and connect students with qualified mental health professionals when appropriate. SECTION 2: Immediate Safety When there is an immediate safety concern, staff should follow the institution's"
+        }
+    ],
+    "validation_notes": [
+        "Mock generation only. Human review is required.",
+        "Retrieval confidence heuristic: 0.3"
+    ]
+}
